@@ -1,6 +1,8 @@
-# Ledgr updates
+# LegFin updates
 
-Release downloads for the Ledgr Android app. This repository holds no source code.
+LegFin was called Ledgr up to version 0.9.2.
+
+Release downloads for the LegFin Android app. This repository holds no source code.
 
 The app checks `releases/latest/download/latest.json` and offers an update when a newer
 version is published. Before installing, it verifies the APK's SHA-256 against
